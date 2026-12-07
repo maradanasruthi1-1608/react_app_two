@@ -1,0 +1,72 @@
+.offers {
+  margin: 30px 8% 55px;
+  padding: 45px 38px;
+  background: #35291f;
+  border-radius: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+}
+.offer-tag {
+  color: #ff663d;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+}
+.offer-content h2 {
+  font-size: 30px;
+  line-height: 1.2;
+  margin-bottom: 12px;
+}
+.offer-description {
+  color: #ddd0c5;
+  font-size: 12px;
+  margin-bottom: 15px;
+}
+.offer-code {
+  background: transparent;
+  color: #ff997a;
+  border: 1px dashed #ff663d;
+  padding: 10px 15px;
+  border-radius: 7px;
+  font-size: 11px;
+}
+.discount-circle {
+  width: 105px;
+  height: 105px;
+  background: #ff663d;
+  border: 5px solid #ff9474;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  transform: rotate(10deg);
+}
+.discount-circle h2 {
+  font-size: 27px;
+}
+.discount-circle p {
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+@media (max-width: 600px) {
+  .offers {
+    padding: 30px 20px;
+    gap: 15px;
+  }
+  .offer-content h2 {
+    font-size: 22px;
+  }
+  .discount-circle {
+    width: 80px;
+    height: 80px;
+    flex-shrink: 0;
+  }
+  .discount-circle h2 {
+    font-size: 21px;
+  }
+}

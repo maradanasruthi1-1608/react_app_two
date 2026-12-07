@@ -1,0 +1,47 @@
+.banner {
+  width: 100%;
+  min-height: 400px;
+  background: #fff2e8;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 50px 8%;
+  gap: 40px;
+}
+.banner-content {
+  flex: 1;
+}
+.tagline {
+  color: #ff663d;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 18px;
+}
+.banner-content h1 {
+  font-size: 46px;
+  line-height: 1.1;
+  color: #29231f;
+  margin-bottom: 18px;
+}
+.description {
+  color: #888;
+  font-size: 14px;
+  line-height: 1.8;
+  max-width: 400px;
+  margin-bottom: 25px;
+}
+.banner-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+.banner-image img {
+  width: 100%;
+  max-width: 700px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 20px;
+  border: 2px solid #ffc4aa;
+  padding: 10px;
+}
